@@ -6,7 +6,7 @@
 ![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-Zero%202W-red.svg)
 ![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o--mini-green.svg)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+![License](https://img.shields.io/badge/License-MITNC--1.0-red.svg)
 
 **Transform your Raspberry Pi Zero 2W into an intelligent voice assistant with the power of OpenAI's latest GPT-4o-mini model!**
 
@@ -260,7 +260,12 @@ We love contributions! Here's how you can help make Orion even better:
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0). See the [LICENSE](LICENSE) file for details. It is source-available, not OSI-approved open source.
+
+This license does not cover third-party code:
+
+- `test_scripts/ledcontrol.py` is Copyright 2018 Google Inc. and remains under the Apache License 2.0, as stated in its header.
+- `test_scripts/mediapipecodes/` appears to be third-party sample code and remains under its original authors' terms.
 
 ---
 
